@@ -1,0 +1,27 @@
+# --- 忽略系统文件 ---
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+
+# --- 忽略大数据集  ---
+datasets/raw/
+# 保留 datasets 文件夹结构，但不传里面的 csv
+!datasets/.gitkeep
+
+# --- 忽略训练好的模型 (体积大，且用户应该自己训练) ---
+checkpoints/*.pth
+checkpoints/*.pkl
+checkpoints/*.json
+# 保留 checkpoints 文件夹结构
+!checkpoints/.gitkeep
+
+# --- 忽略 Spark/Hadoop 临时文件 ---
+metastore_db/
+derby.log
+spark-warehouse/
+
+# --- 其他 ---
+venv/
+env/
